@@ -1,0 +1,6 @@
+[submodule "hardware"]
+	path = hardware
+	url = https://github.com/dhahaj/pipedal.git
+[submodule "firmware"]
+	path = firmware
+	url = https://github.com/dhahaj/pipedal-stomp-firmware.git
