@@ -1,5 +1,5 @@
 [submodule "hardware"]
-	path = hardware
+	path = electronics
 	url = https://github.com/dhahaj/pipedal.git
 [submodule "firmware"]
 	path = firmware
