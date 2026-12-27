@@ -4,3 +4,6 @@
 [submodule "firmware"]
 	path = firmware
 	url = https://github.com/dhahaj/pipedal-stomp-firmware.git
+[submodule "mechanical"]
+	path = mechanical
+	url = https://github.com/dhahaj/pipedal-mechanical.git
